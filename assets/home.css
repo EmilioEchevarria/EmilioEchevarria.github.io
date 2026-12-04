@@ -1,0 +1,55 @@
+body.home {
+  --bg: #1e2431; --panel: #2e2226; --ink: #f4efe6; --muted: #a9b2c3; --accent: #ffd23f;
+  background: var(--bg);
+  color: var(--ink);
+}
+body.home #quarto-content,
+body.home main.content { margin: 0; padding: 0; max-width: none; }
+
+.pixel-home { padding-top: 8px; }
+.pixel-home .stage-wrap { width: 100%; display: flex; justify-content: center; }
+.pixel-home .stage { position: relative; line-height: 0; }
+
+.pixel-home canvas {
+  display: block; cursor: default; touch-action: manipulation;
+  image-rendering: pixelated;            /* safety net: never smooth the art if the browser rescales */
+}
+.pixel-home canvas.hot { cursor: pointer; }
+
+/* Object label shown on hover / first tap */
+.pixel-home .tag {
+  position: absolute; z-index: 3; pointer-events: none; transform: translate(-50%, -100%); display: none;
+  background: var(--panel); color: #fff6dc; border: 2px solid #fff6dc; border-radius: 8px; padding: 6px 10px 5px; line-height: 1;
+  font: 700 13px ui-monospace, Menlo, Consolas, monospace; letter-spacing: .08em; text-transform: uppercase;
+  white-space: nowrap; box-shadow: 3px 3px 0 rgba(0,0,0,.35);
+}
+.pixel-home .tag small {
+  display: block; margin-top: 4px; font-size: 10px; letter-spacing: .04em; color: var(--muted); text-transform: none;
+}
+
+/* Hola! */
+.pixel-home .bubble {
+  position: absolute; z-index: 3; pointer-events: none; display: none; transform: translate(0, -100%);
+  background: #fffaf0; color: #2e2226; border: 3px solid #2e2226; border-radius: 18px;
+  padding: .42em .85em .38em; line-height: 1.1; white-space: nowrap;
+  font: 800 clamp(16px, 1.8vw, 24px) ui-rounded, "SF Pro Rounded", "Nunito", "Segoe UI", system-ui, sans-serif;
+  box-shadow: 3px 3px 0 rgba(0,0,0,.25);
+}
+.pixel-home .bubble::before {
+  content: ""; position: absolute; left: 14px; bottom: -16px; border-style: solid;
+  border-width: 16px 16px 0 0; border-color: #2e2226 transparent transparent transparent;
+}
+.pixel-home .bubble::after {
+  content: ""; position: absolute; left: 17px; bottom: -9px; border-style: solid;
+  border-width: 10px 10px 0 0; border-color: #fffaf0 transparent transparent transparent;
+}
+
+.pixel-home .tagline { text-align: center; color: var(--ink); font-size: 15px; margin: 14px 16px 2px; }
+.pixel-home .hint    { text-align: center; color: var(--muted); font-size: 13px; margin: 4px 16px 28px; }
+
+.pixel-home .toast {
+  position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); background: var(--panel); color: #fff6dc;
+  border: 2px solid #fff6dc; border-radius: 8px; padding: 10px 14px; font: 600 13px ui-monospace, Menlo, Consolas, monospace;
+  box-shadow: 3px 3px 0 rgba(0,0,0,.35); opacity: 0; transition: opacity .2s; pointer-events: none; max-width: 90vw;
+}
+.pixel-home .toast.show { opacity: 1; }

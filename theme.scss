@@ -1,0 +1,47 @@
+/*-- scss:defaults --*/
+
+// Palette
+$navy:  #1e2431;
+$gold:  #ffd23f;
+$cream: #f4efe6;
+$muted: #a9b2c3;
+
+// Inner pages: light background, navy text, gold only as an accent
+$body-bg:    #fbfaf7;
+$body-color: $navy;
+$link-color: $navy;
+
+$font-family-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+// navy like the scene background, gold for hover / current page
+$navbar-bg: $navy;
+$navbar-fg: $cream;
+$navbar-hl: $gold;
+
+
+/*-- scss:rules --*/
+a {
+  text-decoration-color: $gold;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.navbar {
+  .navbar-title { font-weight: 700; letter-spacing: .01em; }
+  .nav-link { border-bottom: 2px solid transparent; }
+  .nav-link:hover,
+  .nav-link:focus,
+  .nav-link.active,
+  .nav-link.scene-hot {           // .scene-hot: set by the homepage when an object is hovered
+    color: $gold !important;
+    border-bottom-color: $gold;
+  }
+}
+
+// Hopefully this will work for phone screens?
+@media (max-width: 575.98px) {
+  .navbar .navbar-title { font-size: .95rem; letter-spacing: 0; }
+}
+@media (max-width: 359.98px) {
+  .navbar .navbar-title { font-size: .75rem; }
+}

@@ -1,0 +1,42 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "!pixel-homepage/"
+  resources:
+    - "pixel-homepage/hotspots.json"
+    - "pixel-homepage/sprites/manifest.json"
+    - "pixel-homepage/sprites/*.png"
+    - "assets/home.js"
+
+website:
+  title: "Emilio Echevarria"
+  description: "Physical oceanographer in Hobart, Tasmania: coastal hazards, tropical cyclones, waves and machine learning."
+  site-url: "https://emilioechevarria.github.io"
+  navbar:
+    title: "Emilio Echevarria"
+    collapse-below: lg
+    right:
+      - text: About
+        href: about.qmd
+      - text: Research
+        href: research.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: CV
+        href: cv.qmd
+      - text: Code
+        href: code.qmd
+      - text: Blog
+        href: blog.qmd
+      - text: Contact
+        href: contact.qmd
+
+format:
+  html:
+    theme:
+      - default
+      - theme.scss
+    toc: false
+    smooth-scroll: true

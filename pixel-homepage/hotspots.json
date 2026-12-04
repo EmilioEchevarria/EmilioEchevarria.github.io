@@ -1,0 +1,143 @@
+[
+  {
+    "id": 1,
+    "key": "about",
+    "label": "About me",
+    "href": "about.html",
+    "box": null,
+    "hit": [],
+    "behind": false
+  },
+  {
+    "id": 2,
+    "key": "publications",
+    "label": "Publications",
+    "href": "publications.html",
+    "box": [
+      259,
+      76,
+      299,
+      107
+    ],
+    "hit": [
+      [
+        259,
+        76,
+        299,
+        107
+      ]
+    ],
+    "behind": false
+  },
+  {
+    "id": 3,
+    "key": "contact",
+    "label": "Contact",
+    "href": "contact.html",
+    "box": [
+      231,
+      80,
+      250,
+      112
+    ],
+    "hit": [
+      [
+        231,
+        80,
+        250,
+        112
+      ]
+    ],
+    "behind": false
+  },
+  {
+    "id": 4,
+    "key": "code",
+    "label": "Code & software",
+    "href": "code.html",
+    "box": [
+      173,
+      59,
+      229,
+      108
+    ],
+    "hit": [
+      [
+        173,
+        59,
+        229,
+        108
+      ],
+      [
+        148,
+        105,
+        184,
+        111
+      ]
+    ],
+    "behind": false
+  },
+  {
+    "id": 5,
+    "key": "cv",
+    "label": "CV",
+    "href": "cv.html",
+    "box": [
+      67,
+      21,
+      107,
+      59
+    ],
+    "hit": [
+      [
+        67,
+        21,
+        107,
+        59
+      ]
+    ],
+    "behind": false
+  },
+  {
+    "id": 6,
+    "key": "blog",
+    "label": "Blog",
+    "href": "blog.html",
+    "box": [
+      2,
+      13,
+      65,
+      153
+    ],
+    "hit": [
+      [
+        2,
+        13,
+        65,
+        153
+      ]
+    ],
+    "behind": false
+  },
+  {
+    "id": 7,
+    "key": "research",
+    "label": "Research",
+    "href": "research.html",
+    "box": [
+      162,
+      8,
+      290,
+      97
+    ],
+    "hit": [
+      [
+        162,
+        8,
+        290,
+        97
+      ]
+    ],
+    "behind": true
+  }
+]

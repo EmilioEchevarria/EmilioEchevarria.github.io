@@ -1,0 +1,24 @@
+---
+pagetitle: "Emilio Echevarria"
+description: "Emilio Echevarria, physical oceanographer in Hobart, Tasmania: coastal hazards, tropical cyclones, waves and machine learning."
+page-layout: custom
+body-classes: home
+css: assets/home.css
+---
+
+```{=html}
+<div class="pixel-home">
+  <h1 class="visually-hidden">Emilio Echevarria, physical oceanographer in Hobart, Tasmania</h1>
+  <div class="stage-wrap"><div class="stage" id="stage">
+    <canvas id="c" role="img"
+      aria-label="Pixel-art study: Emilio at his desk by a window looking out over Tasmanian sea cliffs and kunanyi, with a bookshelf, corkboard, pile of papers and a mate."></canvas>
+    <div class="tag" id="tag"></div>
+    <div class="bubble" id="bubble">¡Hola!</div>
+  </div></div>
+  <p class="tagline">Physical oceanographer · Hobart, Tasmania</p>
+  <p class="hint" id="hint">Loading the room…</p>
+  <noscript><p class="hint">The interactive room needs JavaScript. Use the menu above to get around.</p></noscript>
+  <div class="toast" id="toast" aria-live="polite"></div>
+</div>
+<script src="assets/home.js" defer></script>
+```
