@@ -20,7 +20,7 @@ about:
       href: https://orcid.org/0000-0003-1267-2587
     - icon: github
       text: GitHub
-      href: https://gh.ali360.cloudns.ch/EmilioEchevarria
+      href: https://github.com/EmilioEchevarria
     - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/emilio-roque-echevarria-461816ab/
@@ -34,7 +34,13 @@ I did my PhD in physical oceanography at the University of Tasmania and CSIRO (Q
 
 ### Interests
 
-Numerical wave modelling · tropical cyclone hazard and storm-tide assessment · coastal hydrodynamics and surf-zone processes · wave–current interaction · extreme value analysis and probabilistic risk · machine learning and statistical emulation · remote sensing of ocean waves
+Most of my career has revolved around the numerical modelling of ocean processes, particularly waves. I enjoy using models to represent how the ocean really behaves, from the open ocean to coastal hydrodynamics and the surf zone.
+
+In recent years I've focused increasingly on tropical cyclones, where I see a gap in both our knowledge and the tools available to study them. To obtain more robust statistics than the historical record allows, I use the [Lin et al. (2023) synthetic TC model](https://github.com/linjonathan/tropical_cyclone_risk) to generate thousands of plausible storms. I also work with [parametric TC wind models](https://github.com/EmilioEchevarria/tcwindfields), so they can be applied to these synthetic storms, and I'm now exploring rainfall models with the same aim.
+
+Ultimately, I want to contribute better tools, methods and understanding for estimating the potential impacts of tropical cyclones, so that we're better prepared for them, and to understand how they might change in the future. Extreme value analysis, probabilistic risk assessment and statistical emulation, including machine learning, are central to this work.
+
+Alongside this, I remain interested in the numerical modelling of waves, tides and currents, wave-current interaction, and remote sensing of ocean waves.
 
 ### Education
 

@@ -8,6 +8,6 @@ The best way to reach me is by email.
 - <i class="bi bi-envelope" aria-hidden="true"></i> [echevarria2510@gmail.com](mailto:echevarria2510@gmail.com)
 - <i class="bi bi-geo-alt" aria-hidden="true"></i> Hobart, Tasmania, Australia
 - <i class="bi bi-linkedin" aria-hidden="true"></i> [LinkedIn](https://www.linkedin.com/in/emilio-roque-echevarria-461816ab/)
-- <i class="bi bi-github" aria-hidden="true"></i> [GitHub](https://gh.ali360.cloudns.ch/EmilioEchevarria)
+- <i class="bi bi-github" aria-hidden="true"></i> [GitHub](https://github.com/EmilioEchevarria)
 - <i class="bi bi-mortarboard" aria-hidden="true"></i> [Google Scholar](https://scholar.google.com/citations?user=GsCsbc8AAAAJ&hl=en)
 :::
