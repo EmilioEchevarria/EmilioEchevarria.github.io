@@ -1,0 +1,33 @@
+---
+title: "CV"
+---
+
+[<i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> Download my full CV (PDF)](files/CV_Emilio_Echevarria.pdf){.btn .btn-primary .cv-download}
+
+## Positions
+
+**Postdoctoral Research Fellow**, CSIRO Environment, Hobart · Jun 2023 – Jul 2026<br>
+Probabilistic emulators of tropical cyclone-driven extreme sea levels, winds and waves; machine learning surrogate models for nearshore waves and hydrodynamics.
+
+**WAVEWATCH III Modeller**, MetOcean Solutions (New Zealand MetService), Raglan · Jan 2021 – Jun 2023<br>
+Lead modeller for global and regional WAVEWATCH III models for operational forecasts, hindcasts and consultancy.
+
+## Education
+
+**PhD, Physical Oceanography**, University of Tasmania / CSIRO (Quantitative Marine Science Program) · 2017 – 2021<br>
+Influence of ocean surface currents on the global and regional (Australian) wind-wave field.
+
+**MSc, Physical Oceanography**, University of Buenos Aires · 2010 – 2016<br>
+Alongshore sediment transport along the coast of Buenos Aires.
+
+## Skills
+
+- **Wave and coastal models:** WAVEWATCH III, SWAN, SCHISM-WWMIII, XBeach, SWASH
+- **Programming:** Python, Fortran, MATLAB, Bash; high-performance computing
+- **Machine learning and statistics:** TensorFlow/Keras, scikit-learn, extreme value analysis, Monte Carlo and emulation methods, harmonic/tidal analysis
+
+## Teaching
+
+**Teaching Assistant**, Department of Atmospheric and Oceanic Sciences, University of Buenos Aires · 2016
+
+See [Publications](publications.qmd) for papers and reports.

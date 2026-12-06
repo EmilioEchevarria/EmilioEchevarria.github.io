@@ -5,11 +5,13 @@ $navy:  #1e2431;
 $gold:  #ffd23f;
 $cream: #f4efe6;
 $muted: #a9b2c3;
+$gold-deep: #d9a400;   // darker gold: visible as an underline on the light background
 
 // Inner pages: light background, navy text, gold only as an accent
 $body-bg:    #fbfaf7;
 $body-color: $navy;
 $link-color: $navy;
+$primary:    $navy;    // buttons, about-page link buttons, focus rings
 
 $font-family-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
@@ -21,7 +23,7 @@ $navbar-hl: $gold;
 
 /*-- scss:rules --*/
 a {
-  text-decoration-color: $gold;
+  text-decoration-color: $gold-deep;
   text-decoration-thickness: 2px;
   text-underline-offset: 3px;
 }
@@ -45,3 +47,68 @@ a {
 @media (max-width: 359.98px) {
   .navbar .navbar-title { font-size: .75rem; }
 }
+// ---- Inner pages ---------------------------------------------------------
+
+// Page title with a short gold bar underneath
+#title-block-header .title::after {
+  content: ""; display: block; width: 3rem; height: 4px; margin-top: .45rem;
+  background: $gold; border-radius: 2px;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+  background: $gold; border-color: $gold; color: $navy;
+}
+
+// Publications (built by filters/publications.lua)
+.pub-list ul { list-style: none; padding-left: 0; }
+.pub-list li {
+  margin: 0 0 .9rem; padding-left: .85rem; line-height: 1.5;
+  border-left: 3px solid $gold;
+}
+a.pub-link {
+  display: inline-block; padding: 0 .45em; vertical-align: 1px;
+  font-size: .78em; font-weight: 600; line-height: 1.5; text-decoration: none;
+  border: 1px solid $navy; border-radius: 4px;
+  &:hover { background: $gold; border-color: $gold; }
+}
+
+// Research: room for figures, and a "Related:" line under each theme
+.figure-placeholder {
+  margin: 1rem 0; padding: 2.25rem 1rem; text-align: center; font-size: .95rem;
+  color: #5d6577; background: #f2f0e9; border: 2px dashed #c7ccd6; border-radius: 8px;
+}
+.related { font-size: .9rem; color: #4a5263; margin-bottom: 1.75rem; }
+
+// Code: software cards
+.software-card {
+  height: 100%; padding: 1.1rem 1.25rem;
+  background: #fff; border: 1px solid #e4e1d8; border-radius: 10px;
+  img { width: 100%; border-radius: 6px; }
+  h3 { margin-top: .25rem; }
+  .card-link { margin-right: 1rem; font-weight: 600; }
+}
+.placeholder-card { background: transparent; border-style: dashed; color: #5d6577; }
+
+// CV
+.cv-download { margin: .25rem 0 1.25rem; }
+
+// Contact
+.contact-list ul { list-style: none; padding-left: 0; }
+.contact-list li { margin: .55rem 0; font-size: 1.05rem; }
+.contact-list .bi { display: inline-block; width: 1.7em; }
+
+// Blog: pixel art stays crisp when scaled up
+img.pixelated, .pixelated img { image-rendering: pixelated; max-width: 100%; height: auto; }
+
+// Publications: notice shown while entries are missing DOIs
+.pub-notice {
+  margin: 0 0 1.25rem; padding: .6rem .9rem; font-size: .92rem;
+  background: #fff8db; border-left: 4px solid $gold; border-radius: 4px;
+  p { margin: 0; }
+}
+
+// About: breathing room above the photo when the layout stacks on phones
+@media (max-width: 767.98px) {
+  .about-entity { margin-top: 1.25rem; }
+}
+.about-entity .title::after { margin-left: auto; margin-right: auto; }   // About: title is centred

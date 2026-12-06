@@ -1,0 +1,45 @@
+---
+title: "Emilio Echevarria"
+subtitle: "Physical oceanographer · Hobart, Tasmania"
+pagetitle: "About"
+image: assets/emilio.jpg
+image-alt: "Photo of Emilio Echevarria"
+about:
+  template: trestles
+  image-shape: rounded
+  image-width: 14em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:echevarria2510@gmail.com
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=GsCsbc8AAAAJ&hl=en
+    - icon: person-badge
+      text: "ORCID"
+      href: https://orcid.org/0000-0003-1267-2587
+    - icon: github
+      text: GitHub
+      href: https://gh.ali360.cloudns.ch/EmilioEchevarria
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/emilio-roque-echevarria-461816ab/
+---
+
+I'm a physical oceanographer based in Hobart, Tasmania. I work on numerical modelling of ocean waves and coastal hydrodynamics, tropical cyclone hazards, and machine learning for coastal processes.
+
+From 2023 to 2026 I was a Postdoctoral Research Fellow at CSIRO with the Sea Level, Waves and Coastal Extremes team, where I led the development of probabilistic emulators of tropical cyclone-driven extreme sea levels, winds and waves, and built machine learning surrogate models for nearshore waves and hydrodynamics. Before that I was a WAVEWATCH III modeller at MetOcean Solutions (New Zealand MetService), working on global and regional wave models for operational forecasts and hindcasts.
+
+I did my PhD in physical oceanography at the University of Tasmania and CSIRO (QMS program), on how ocean surface currents shape the global and Australian wind-wave field, and my MSc at the University of Buenos Aires, on alongshore sediment transport on the coast of Buenos Aires.
+
+### Interests
+
+Numerical wave modelling · tropical cyclone hazard and storm-tide assessment · coastal hydrodynamics and surf-zone processes · wave–current interaction · extreme value analysis and probabilistic risk · machine learning and statistical emulation · remote sensing of ocean waves
+
+### Education
+
+**PhD, Physical Oceanography**, 2017–2021<br>
+University of Tasmania / CSIRO
+
+**MSc, Physical Oceanography**, 2010–2016<br>
+University of Buenos Aires

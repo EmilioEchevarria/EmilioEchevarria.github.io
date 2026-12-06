@@ -1,0 +1,12 @@
+# Quarto build output and cache (the site is built by GitHub Actions)
+/.quarto/
+/_site/
+/site_libs/
+**/*.quarto_ipynb
+
+# Python / editor clutter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+Thumbs.db

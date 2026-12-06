@@ -3,12 +3,14 @@ project:
   output-dir: _site
   render:
     - "*.qmd"
+    - "*.ipynb"
     - "!pixel-homepage/"
   resources:
     - "pixel-homepage/hotspots.json"
     - "pixel-homepage/sprites/manifest.json"
     - "pixel-homepage/sprites/*.png"
     - "assets/home.js"
+    - "files/"
 
 website:
   title: "Emilio Echevarria"

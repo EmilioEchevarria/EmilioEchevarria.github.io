@@ -1,0 +1,33 @@
+---
+title: "Code & software"
+---
+
+Open-source tools I've written. More on [GitHub](https://github.com/EmilioEchevarria).
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+::: {.software-card}
+![](assets/cmargentina.png){fig-alt="The cmargentina colormaps shown as colour strips: sudestada, misiones, fileteado, ferro, mate, asado, malbec, pampa, santa_rosa, caminito and sol_de_mayo."}
+
+### cmargentina
+
+Argentina-inspired colormaps for matplotlib
+
+```bash
+pip install cmargentina
+```
+
+[PyPI](https://pypi.org/project/cmargentina/){.card-link} [GitHub](https://github.com/EmilioEchevarria/cmargentina){.card-link}
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.software-card .placeholder-card}
+### [PLACEHOLDER] Project name
+
+One or two sentences on what it does, plus an install command and links. Copy the cmargentina card in `code.qmd` to add more.
+:::
+:::
+
+:::

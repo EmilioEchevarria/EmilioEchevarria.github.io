@@ -1,0 +1,10 @@
+---
+title: "Publications"
+publications-bib: publications.bib
+publications-highlight: Echevarria
+filters:
+  - filters/publications.lua
+---
+
+::: {#publications}
+:::
