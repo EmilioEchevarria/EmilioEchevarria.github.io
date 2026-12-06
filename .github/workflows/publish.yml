@@ -1,0 +1,49 @@
+# Renders the Quarto site and publishes it to GitHub Pages on every push to main.
+# Requires: repo Settings -> Pages -> Build and deployment -> Source: "GitHub Actions".
+
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:        # also allows a manual run from the Actions tab
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:                # never run two deployments at once
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.11.9   # same version as on your computer; bump both together
+
+      - name: Render site
+        run: quarto render
+
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
