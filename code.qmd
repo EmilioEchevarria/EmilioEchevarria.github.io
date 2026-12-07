@@ -23,10 +23,18 @@ pip install cmargentina
 :::
 
 ::: {.g-col-12 .g-col-md-6}
-::: {.software-card .placeholder-card}
-### [PLACEHOLDER] Project name
+::: {.software-card}
+![](assets/Charley.gif){fig-alt="Animated map of Tropical Cyclone Charley (2004) wind speeds over the Florida peninsula, computed with tcwindfields. The storm moves north-north-east along a dashed track line; the colour scale runs from 0 to over 40 m/s."}
 
-One or two sentences on what it does, plus an install command and links. Copy the cmargentina card in `code.qmd` to add more.
+### tcwindfields
+
+Parametric 2D wind and pressure fields for tropical cyclone tracks, using the Chavas, Lin & Emanuel (2015) or Holland (1980) wind models. Above: wind speeds during TC Charley (2004).
+
+```bash
+pip install tcwindfields
+```
+
+[PyPI](https://pypi.org/project/tcwindfields/){.card-link} [GitHub](https://github.com/EmilioEchevarria/tcwindfields){.card-link}
 :::
 :::
 
