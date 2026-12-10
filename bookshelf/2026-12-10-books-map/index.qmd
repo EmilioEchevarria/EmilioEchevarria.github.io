@@ -1,0 +1,45 @@
+---
+title: "Where my books come from"
+description: "Every book on my shelf, on a map of where its author is from."
+date: 2026-12-10
+categories: [books, maps]
+image: thumbnail.png
+image-alt: "World map coloured by number of books per country"
+css: books-map.css
+resources:
+  - books.csv
+  - world.json
+  - books-map.js
+---
+
+::: {.column-page}
+```{=html}
+<div id="books-map" class="books-map">
+  <div class="bm-stats"></div>
+  <figure class="bm-figure">
+    <div class="bm-map"></div>
+    <figcaption class="bm-legend"></figcaption>
+  </figure>
+  <div class="bm-dock" aria-live="polite"></div>
+</div>
+```
+:::
+
+```{=html}
+<details class="bm-shelf">
+  <summary data-count="">The whole shelf, country by country</summary>
+  <div id="books-list" class="books-list">
+    <p>The list needs JavaScript. The raw data is in <a href="books.csv">books.csv</a>.</p>
+  </div>
+</details>
+```
+
+```{=html}
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"
+        integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i"
+        crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"
+        integrity="sha384-Ukv1p/xTma6P4/2bY5KzWBw+ydSpXmhCMtyciIQVDJ1RmOxtCYNMF1uXT9T63H67"
+        crossorigin="anonymous"></script>
+<script src="books-map.js"></script>
+```

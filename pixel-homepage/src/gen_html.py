@@ -106,7 +106,7 @@ async function init() {
   emAlpha = eg.getImageData(0, 0, ec.width, ec.height).data;
   // nav
   const nav = document.getElementById('nav');
-  for (const key of ['about', 'research', 'publications', 'cv', 'code', 'blog', 'contact']) {
+  for (const key of ['about', 'research', 'publications', 'cv', 'code', 'bookshelf', 'contact']) {
     const h = HOT.find(x => x.key === key);
     const a = document.createElement('a'); a.href = h.href; a.textContent = h.label; a.dataset.id = h.id;
     a.addEventListener('mouseenter', () => { navHover = h.id; draw(); });

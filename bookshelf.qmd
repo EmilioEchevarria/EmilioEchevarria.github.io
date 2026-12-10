@@ -1,0 +1,13 @@
+---
+title: "Bookshelf"
+description: "Things that aren't research: books, maps and whatever else ends up on the shelf."
+listing:
+  contents: bookshelf
+  sort: "date desc"
+  type: default
+  categories: false
+  sort-ui: false
+  filter-ui: false
+  feed: true
+  fields: [image, date, title, description]
+---

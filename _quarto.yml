@@ -30,8 +30,6 @@ website:
         href: cv.qmd
       - text: Code
         href: code.qmd
-      - text: Blog
-        href: blog.qmd
       - text: Contact
         href: contact.qmd
 

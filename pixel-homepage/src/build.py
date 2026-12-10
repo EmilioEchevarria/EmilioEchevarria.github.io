@@ -167,7 +167,7 @@ HOT = [
     dict(key='contact', label='Contact', href='contact.html', box=clip(bbox_of(mate_only)), behind=False),
     dict(key='code', label='Code & software', href='code.html', box=clip(bbox_of(mon_only)), behind=False, extra=[kb_box]),
     dict(key='cv', label='CV', href='cv.html', box=clip(bbox_of(cork)), behind=False),
-    dict(key='blog', label='Blog', href='blog.html', box=clip(bbox_of(shelf, stop)), behind=False),
+    dict(key='bookshelf', label='Bookshelf', href='bookshelf.html', box=clip(bbox_of(shelf, stop)), behind=False),
     dict(key='research', label='Research', href='research.html', box=win_box, behind=True),
 ]
 hot_json = []

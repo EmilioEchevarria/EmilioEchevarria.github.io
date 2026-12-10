@@ -100,9 +100,9 @@
   },
   {
     "id": 6,
-    "key": "blog",
-    "label": "Blog",
-    "href": "blog.html",
+    "key": "bookshelf",
+    "label": "Bookshelf",
+    "href": "bookshelf.html",
     "box": [
       2,
       13,

@@ -1,0 +1,12 @@
+# Settings shared by every article in bookshelf/
+
+author: "Emilio Echevarria"
+
+# .qmd posts with code cells: the code runs on your computer when you render,
+# and the results are saved in _freeze/ (commit that folder). The GitHub Action
+# then reuses them, so it never needs Python. Jupyter notebooks (.ipynb) are
+# never re-executed; their saved outputs are shown as they are.
+execute:
+  freeze: auto
+
+# Comments (giscus) will be switched on here in a later step.
